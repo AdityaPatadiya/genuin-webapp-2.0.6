@@ -79,6 +79,11 @@ const nextConfig = {
           source: "/next2/_next/image/:path*",
           destination: "/_next/image/:path*",
         },
+        // Rewrite for the GenAI SDK stylesheet route
+        {
+          source: "/genai-sdk.css",
+          destination: "/genai-sdk-styles",
+        },
       ],
     };
   },
