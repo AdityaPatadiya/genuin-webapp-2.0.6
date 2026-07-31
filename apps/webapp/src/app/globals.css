@@ -413,3 +413,7 @@
     rotateSmooth 3s linear infinite,
     opacityFade 3s infinite alternate;
 }
+
+#genuin-overlay-host-expand-view {
+  z-index: 2147483647 !important;
+}

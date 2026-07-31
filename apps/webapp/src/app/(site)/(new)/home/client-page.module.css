@@ -85,9 +85,9 @@
  * brand, which lets the article drawer remain above it. Raise the host—not the
  * placement—so the complete player and comments UI covers the drawer.
  */
-:global(#genuin-overlay-host-expand-view) {
+/* :global(#genuin-overlay-host-expand-view) {
   z-index: 2147483647 !important;
-}
+} */
 
 .unavailable {
   display: grid;
