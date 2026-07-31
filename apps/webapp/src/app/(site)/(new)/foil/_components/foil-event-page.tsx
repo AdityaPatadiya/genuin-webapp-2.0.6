@@ -1,7 +1,7 @@
 import type { FoilEvent } from "../_data/foil-events";
 
-import { ArticlePlacement } from "./foil-source-page";
 import styles from "./foil-event-page.module.css";
+import { ArticlePlacement } from "./foil-source-page";
 
 type FoilEventPageProps = {
   event: FoilEvent;
