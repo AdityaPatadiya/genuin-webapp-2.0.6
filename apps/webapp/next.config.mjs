@@ -69,6 +69,10 @@ const nextConfig = {
   async rewrites() {
     return {
       beforeFiles: [
+        {
+          source: "/genai-sdk.css",
+          destination: "/genai-sdk-styles",
+        },
         // Rewrite requests to /next2/_next/* to serve assets properly
         {
           source: "/next2/_next/:path*",

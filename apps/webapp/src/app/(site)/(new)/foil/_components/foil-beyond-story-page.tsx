@@ -1,7 +1,7 @@
 import type { FoilBeyondStory } from "../_data/foil-beyond-stories";
 
-import { ArticlePlacement } from "./foil-source-page";
 import styles from "./foil-beyond-story-page.module.css";
+import { ArticlePlacement } from "./foil-source-page";
 
 type FoilBeyondStoryPageProps = {
   story: FoilBeyondStory;

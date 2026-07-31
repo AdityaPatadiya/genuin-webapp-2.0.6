@@ -3,13 +3,13 @@
 import { Home, type ChampionshipEntry } from "@genuin/components/page/home/home";
 import { useCallback, useEffect, useRef, useState } from "react";
 
+import { FoilLocalAthletePage } from "../foil/_components/foil-athlete-page";
 import { FoilBeyondStoryPage } from "../foil/_components/foil-beyond-story-page";
 import { FoilEventPage } from "../foil/_components/foil-event-page";
-import { FoilLocalAthletePage } from "../foil/_components/foil-athlete-page";
 import { FoilLocalArticlePage } from "../foil/_components/foil-source-page";
-import { getFoilBeyondStory } from "../foil/_data/foil-beyond-stories";
 import { getFoilArticle } from "../foil/_data/foil-articles";
 import { getFoilAthlete } from "../foil/_data/foil-athletes";
+import { getFoilBeyondStory } from "../foil/_data/foil-beyond-stories";
 import { getFoilEvent } from "../foil/_data/foil-events";
 
 import styles from "./client-page.module.css";

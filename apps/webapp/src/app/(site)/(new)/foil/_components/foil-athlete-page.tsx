@@ -2,8 +2,8 @@ import Link from "next/link";
 
 import type { FoilAthlete } from "../_data/foil-athletes";
 
-import { ArticlePlacement } from "./foil-source-page";
 import styles from "./foil-athlete-page.module.css";
+import { ArticlePlacement } from "./foil-source-page";
 
 type FoilLocalAthletePageProps = {
   athlete: FoilAthlete;
