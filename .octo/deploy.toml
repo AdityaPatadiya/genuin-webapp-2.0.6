@@ -1,6 +1,6 @@
 octo_can_deploy = true
 
-dockerfile = "apps/webapp/Dockerfile"
+dockerfile = "apps/webapp/Dockerfile.demo"
 build_context = "."
 container_port = 4000
 healthcheck_path = "/home"
